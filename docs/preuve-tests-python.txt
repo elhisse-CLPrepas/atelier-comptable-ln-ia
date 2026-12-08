@@ -1,0 +1,15 @@
+test_dates_meme_si_soldee (test_controle.TestControle.test_dates_meme_si_soldee) ... ok
+test_decimal_exact (test_controle.TestControle.test_decimal_exact) ... ok
+test_invalide (test_controle.TestControle.test_invalide) ... ok
+test_jour_reference (test_controle.TestControle.test_jour_reference) ... ok
+test_lot (test_controle.TestControle.test_lot) ... ok
+test_meme_reference_autre_tiers (test_controle.TestControle.test_meme_reference_autre_tiers) ... ok
+test_montants_hors_perimetre (test_controle.TestControle.test_montants_hors_perimetre) ... ok
+test_sans_paiement_et_sans_echeance (test_controle.TestControle.test_sans_paiement_et_sans_echeance) ... ok
+test_surpaiement (test_controle.TestControle.test_surpaiement) ... ok
+test_vide (test_controle.TestControle.test_vide) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.014s
+
+OK

@@ -1,0 +1,7 @@
+﻿reference,constat,preuve,action
+F-101,Solde 0 MAD ; réglée,L01 + M01,Valider le rapprochement
+F-102,Solde 800 MAD ; échéance dépassée,L02 + M02 + M03,Valider le rapprochement
+F-103,À vérifier : TTC ou échéance incohérents/manquants,L03,Contrôler la source
+F-104,Solde 900 MAD ; échéance à venir ou du jour,L04,Valider le rapprochement
+F-104,Doublon à isoler,L04 + L05,Vérifier la pièce originale
+F-999,Mouvement non rapproché : 350 MAD,M04,Identifier la pièce

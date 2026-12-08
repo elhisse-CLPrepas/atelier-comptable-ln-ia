@@ -1,0 +1,23 @@
+__pycache__/
+.env
+*.key
+participants/
+
+# Secrets et configuration locale
+.env.*
+!.env.example
+*.pem
+*.pfx
+*.p12
+
+# Fichiers temporaires et caches
+~$*
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.py[cod]
+node_modules/
+.venv/
+venv/

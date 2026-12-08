@@ -1,0 +1,1 @@
+PASS : 10 prompts synchronisés, 6 binômes, édition, progression, isolation, rechargement, filtre, copie et repli, 2 exports, JSON restauration/refus, reset/annulation, stockage indisponible/corrompu. DOM simulé ; navigateur réel à tester.

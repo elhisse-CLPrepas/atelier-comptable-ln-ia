@@ -7,3 +7,11 @@ Lire PROMPT-MAITRE.md puis AGENTS.md pour poursuivre avec Oria-Code. Les sources
 Production du 6 décembre : [plan](docs/PLAN-FINALISATION.md), [rapport de recette](docs/RAPPORT-RECETTE.md), [checklist finale](docs/CHECKLIST-FINALE.md), [risques](docs/REGISTRE-RISQUES.md). Les dix tests Python et le contrat JavaScript `node tests/application.test.cjs` passent ; ce dernier simule le DOM et ne remplace pas la recette navigateur sur les six postes. Le support textuel docs/PRESENTATION.md est enrichi ; le PPTX existant reste à adapter et vérifier par le formateur.
 
 Pour reprendre un brouillon : sélectionner son binôme, sauvegarder le fichier JSON, puis le restaurer dans le même binôme (remplacement après confirmation). Les deux Markdown constituent les livrables lisibles ; le JSON sert à la reprise. À une nouvelle ouverture la sélection revient à B01 : sélectionner son binôme avant toute saisie. Ne pas partager les sauvegardes hors du circuit approuvé.
+
+## Portail public GitHub Pages
+
+Adresse : https://elhisse-clprepas.github.io/atelier-comptable-ln-ia/
+
+Le portail `index.html` présente le parcours et relie les deux PWA publiées séparément. L’interface initiale reste dans `atelier.html`. Le dossier `ressources/` contient une copie des 30 documents fictifs et leur archive ZIP ; les dossiers sources parents restent inchangés.
+
+Le workflow `.github/workflows/pages.yml` publie uniquement les fichiers publics dans GitHub Pages à chaque push sur `main`. Le paramètre Pages du dépôt utilise GitHub Actions.

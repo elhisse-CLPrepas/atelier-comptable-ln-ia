@@ -1,3 +1,16 @@
+## État de production du 9 décembre 2026
+
+- [x] Portail GitHub Pages publié à la demande de l’utilisateur, deux PWA reliées.
+- [x] Dix pièces fictives en Word, PDF et PNG, plus ZIP.
+- [x] Support web, fiche de séance et kit hors ligne produits.
+- [x] Contrat JavaScript et dix tests Python réussis.
+- [ ] Essais visuels, clavier, exports et installation sur les six postes.
+- [ ] Validation métier et décision de séance signées.
+
+Les cases de terrain ci-dessous restent ouvertes faute de preuve. Pour l’interface initiale, ouvrir atelier.html ; index.html est le portail. Les exports des PWA sont des ZIP distincts des exports Markdown/JSON de l’interface initiale.
+
+---
+
 # Préparation finale — mercredi 9 décembre 2026
 
 Une case cochée exige une preuve datée et un responsable. La recette automatisée ne remplace pas les essais sur six postes.

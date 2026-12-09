@@ -8,8 +8,6 @@ test_montants_hors_perimetre (test_controle.TestControle.test_montants_hors_peri
 test_sans_paiement_et_sans_echeance (test_controle.TestControle.test_sans_paiement_et_sans_echeance) ... ok
 test_surpaiement (test_controle.TestControle.test_surpaiement) ... ok
 test_vide (test_controle.TestControle.test_vide) ... ok
-
 ----------------------------------------------------------------------
 Ran 10 tests in 0.014s
-
 OK

@@ -1,3 +1,9 @@
+## Actualisation du 9 décembre 2026
+
+La publication GitHub Pages a été explicitement demandée par l’utilisateur. Le dépôt Git, le portail, les deux liens PWA et les 30 documents fictifs sont livrés. Le support web, la fiche de séance et le kit hors ligne complètent la production. Les mentions « aucune publication » et « aucun Git » ci-dessous décrivent uniquement l’état du 6 décembre. Voir [état final](ETAT-FINAL-PRODUCTION.md).
+
+---
+
 # Plan de finalisation — Oria-Code
 
 Établi le 6 décembre 2026 pour le mercredi 9 décembre 2026, 09 h–16 h, Marrakech. Douze participants, six binômes B01–B06. Périmètre local, données fictives, aucune publication.

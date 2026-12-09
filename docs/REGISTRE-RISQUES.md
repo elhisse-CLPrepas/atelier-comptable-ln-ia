@@ -1,3 +1,9 @@
+## Actualisation du 9 décembre 2026
+
+La publication du portail et des documents fictifs a été explicitement demandée et réalisée. Les mentions d’absence de publication ci-dessous sont historiques. Le support web complète le PPTX inchangé. Les sauvegardes des applications ne sont pas interchangeables. L’accès navigateur est indisponible dans cette session : les essais sur postes restent nécessaires.
+
+---
+
 # Risques et contrôles — 6 décembre 2026
 
 | Risque | Niveau | Contrôle et responsable | État / preuve |

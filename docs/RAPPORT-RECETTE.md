@@ -1,3 +1,9 @@
+## Complément de recette — 9 décembre 2026
+
+Portail, 30 documents fictifs, archives ZIP, support web et fiche de séance produits. Contrat JavaScript et dix tests Python relancés avec succès. Les preuves ont été régénérées. Accès navigateur indisponible : aucune recette visuelle, installation PWA ou manipulation sur six postes n’est certifiée. Le support web complète le PPTX inchangé. La publication est autorisée ; le rapport du 6 décembre ci-dessous est historique. Voir ETAT-FINAL-PRODUCTION.md.
+
+---
+
 # Rapport de recette — Oria-Code — 6 décembre 2026
 
 ## Décision proposée
